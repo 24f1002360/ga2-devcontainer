@@ -1,7 +1,8 @@
 {
   "name": "ga2-132588",
   "features": {
-    "ghcr.io/devcontainers/features/python:1": {}
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/devcontainers/features/uv:1": {}
   },
   "customizations": {
     "vscode": {
@@ -11,5 +12,5 @@
       ]
     }
   },
-  "postCreateCommand": "pip install fastapi"
+  "postCreateCommand": "uv pip install fastapi"
 }
